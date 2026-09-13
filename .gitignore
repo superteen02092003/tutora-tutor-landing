@@ -1,0 +1,11 @@
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# Tài liệu tham khảo và bản nháp — không đẩy lên vì repo này được serve công khai
+* - Copy.*
+preply*.txt
+qr/
